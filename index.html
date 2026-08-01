@@ -1,0 +1,37 @@
+<!-- Comments - are not read as part of the code.
+ Comments are used for documentation or explanation to our code
+ 
+For generating the comment: [ CRTL + / ]-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Twitter Trending Topics</title>
+        <!-- <link rel="stylesheet" href="./style.css"> -->
+
+        <!-- ChartJS -->
+         <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">       
+    </head>
+
+    <body>
+        <div class="bg-dark p-5">
+            <h1 class="text-light fw-bold mb-1">Explore Today's Top 10 X Trends </h1>
+            <p class="text-secondary fs-6 mb-0">
+                Live data as of <span id="date" class="text-info fw-semibold"></span>
+            </p>
+
+            <canvas class="text-light" id="myChart"></canvas>
+
+        </div>
+
+        
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="./index.js"></script>
+    </body>
+
+</html>
